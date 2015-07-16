@@ -2,7 +2,7 @@ Welcome to the MvcMovie wiki!
 
 **Part One: Intro to MVC:**
 
-1. In the Class named - StartUp, Configuration(IAppBuilder app) ConfigureAuth(IAppBuilder app) methods are called to run the application and to display the first page.
+1. In the Class named - StartUp, Configuration(IAppBuilder app) and ConfigureAuth(IAppBuilder app) methods are called to run the application and to display the first page.
 
 2. The application is running on Port # 62344.
 
