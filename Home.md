@@ -1,6 +1,6 @@
 Welcome to the MvcMovie wiki!
 
-Part One: Intro to MVC:
+**Part One: Intro to MVC:**
 
 1. In the Class Name - StartUp, ConfigureAuth(IAppBuilder app) Method is called to run the application and to display the first page.
 
