@@ -6,6 +6,7 @@ Example for {Controller, action, id} is {HelloWorld, index, 3}
 
 2. Default controller is HelloWorld and action is index.
 
+
 3. Parameters can be passed either through query strings or through route data. 
  Following the ? character, parameters can be passed through query strings and each parameter is separated by &. The type of parameters is mentioned in the action(method) in the controller.
 example - http:/localhost:xxxx/Helloworld/Welcome?name=abc&&number=4
