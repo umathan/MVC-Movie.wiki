@@ -1,6 +1,6 @@
 What is DBContext<Movie>?
 
-DbContext is the collection set that uses Movie class to create an instance of Movie.
+DbSet is the collection set that uses Movie class to create an instance of Movie. The MovieDBContext inherits the functions from DbContext file
 
 What is the {get; set;} syntax and what does it do?
 
